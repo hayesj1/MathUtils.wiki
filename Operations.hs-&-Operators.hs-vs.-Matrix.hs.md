@@ -1,0 +1,3 @@
+# When to use Operations.hs & Operators.hs vs. Matrix.hs
+
+Operations.hs and Operators.hs exclusively use `ListMatrix a' (type synonym for `[[a]]', exported by Util.hs), whereas Matrix.hs adds the Matrix datatype and uses it exclusively. The Matrix datatype is implemented using LinkedLists (from LinkedList.hs) and is safer, requires less boilerplate to use, but has more boilerplate to create. ListMatrix is less safe, requires more boilerplate to use, but is quick and easy to create. thus it is suggested to use ListMatrix for experimentation and short-term projects/code. Matrix should be preferred for long-term projects/code and bigger or more complex problems.
